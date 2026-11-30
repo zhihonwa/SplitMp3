@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0B0B18</color>
+    <color name="surface">#161A2E</color>
+    <color name="surface_pressed">#1F2440</color>
+    <color name="surface_disabled">#141728</color>
+    <color name="border">#2A3050</color>
+    <color name="border_disabled">#1F2440</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#A7B0C0</color>
+    <color name="text_tertiary">#8B96AA</color>
+    <color name="text_disabled">#5B6478</color>
+
+    <color name="primary">#6366F1</color>
+    <color name="primary_pressed">#4F46E5</color>
+    <color name="primary_disabled">#262B44</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="success">#22C55E</color>
+    <color name="success_pressed">#16A34A</color>
+    <color name="success_disabled">#262B44</color>
+    <color name="on_success">#052E16</color>
+    <color name="success_text">#86EFAC</color>
+    <color name="success_surface">#12281D</color>
+
+    <color name="danger">#DC2626</color>
+    <color name="danger_pressed">#B91C1C</color>
+    <color name="danger_disabled">#262B44</color>
+    <color name="on_danger">#FFFFFF</color>
+
+    <color name="marks_surface">#171A32</color>
+    <color name="marks_border">#2E3358</color>
+    <color name="marks_text">#C7D2FE</color>
+    <color name="progress_track">#2A3050</color>
+</resources>

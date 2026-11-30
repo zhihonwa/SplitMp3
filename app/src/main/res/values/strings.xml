@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">切割mp3</string>
+    <string name="subtitle">简单好用</string>
+    <string name="current_audio">当前音频</string>
+    <string name="pick_file">选择文件</string>
+    <string name="no_file">尚未选择音频</string>
+    <string name="time_zero">00:00.0 / 00:00.0</string>
+    <string name="time_format">%1$s / %2$s</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="back_5">«5 秒</string>
+    <string name="forward_5">5 秒»</string>
+    <string name="mark_start">标记起点 A</string>
+    <string name="mark_end">标记终点 B</string>
+    <string name="marks_title">标记区间</string>
+    <string name="marks_hint">点击时间可跳转播放</string>
+    <string name="mark_a_value">起点 A · %1$s</string>
+    <string name="mark_b_value">终点 B · %1$s</string>
+    <string name="range_empty">区间 —</string>
+    <string name="range_value">区间 %1$s</string>
+    <string name="jumped_to">已跳转到 %1$s 播放</string>
+    <string name="delete_selection">删除 A–B</string>
+    <string name="clear_marks">清除</string>
+    <string name="split_here">分割</string>
+    <string name="save_result">保存结果</string>
+    <string name="reset_original">还原</string>
+    <string name="status_ready">选择一首 MP3 开始</string>
+    <string name="processing">正在处理</string>
+    <string name="version_label">v1.06</string>
+    <string name="version_content_description">查看应用简介，版本 v1.06</string>
+    <string name="about_title">关于 切割mp3</string>
+    <string name="about_message">切割mp3 是一款轻量的本地 MP3 剪辑工具，支持 A-B 标记、选区删除、分割以及淡入淡出处理。\n\n所有处理都在你的设备上完成，不会上传音频。\n\n版本 v1.06\n开发者 zhihonwa</string>
+    <string name="about_ok">知道了</string>
+</resources>
